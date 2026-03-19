@@ -22,3 +22,7 @@ PreparedMissions/
 
 #Ignore test templates
 Map-Templates/Antistasi-TEST-**
+
+_reference/
+GEMINI.md
+ideas.md
