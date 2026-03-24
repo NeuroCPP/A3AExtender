@@ -1,2 +1,4 @@
 protocol = 1;
-publishedid = -1; //ToDo add mod publisheID
+publishedid = 0;
+name = "A3 Antistasi Extender example";
+timestamp = 1640000000;
